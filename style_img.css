@@ -1,0 +1,22 @@
+/* de esta manera puedo agregar estilo al llamar las etiquetas */
+
+body{
+    background-color: aqua;
+}
+
+
+/* class */
+/* De esta manera puedo llamar un objeto especifico al cual quiero agregarle estilo */
+
+.titulo {
+    font-size: 40px;
+    color: brown;
+}
+
+/* ID */
+/* De esta manera puedo llamar un objeto especifico al cual quiero ponerle estilo  */
+
+#texto {
+    text-align: center;
+    color: blue;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">  <!--este meta le indica al navegador que vamos a usar caracteres especiales y que asi el navegador pueda leerlo-->
+    <meta name="description" content="Este es un pequeño paso para todo lo que voy a lograr"> <!--este meta le mostrara al usuario una breve descripcion que aparece bajo la url despues de encontrarlo en el navegador-->
+    <meta name="robots" content="index,follow"> <!--este meta nos ayuda con los robots de busqueda y ayudarnos a pisicionar nuestra pagina, en content que pusimos nos ayuda a darle acceso a los robots a posicionar en los motores de busqueda-->
+    <title>Es un paso de muchos</title> <!--es el titulo que aparece en la parte superior donde se diferencian las pestañas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--este meta nos ayuda a que el tamaño de la pagina se ajuste al dispositivo desde el que se esta ingresando-->
+    <link rel="stylesheet" href="./css/styles.css "> <!--es una etiqueta para nombrar el css, el atributo "rel" es quien indica que lo que va  a cargar es una hoja de estilos y el atributo "href" es quien nos da la referencia de donde esta esta hoja-->
+</head>
+<body>
+    <link rel="stylesheet" href="./css/style_img.css">
+    <nav>
+        <main>
+            <section>
+                <h1 id="texto">LISTA DE MERCADO</h1>
+                <ul>
+                    <li>Verduras</li>
+                    <figure>
+                         <img src="./clase_Img/verduras.jpg" alt="foto de verduras">  <!-- el src nos indica cual es la ruta en donde se enucenta la imagen y el alt nos da un texto en caso de que la imagen no cargue-->
+                        <figcaption>Es la imagen de unas verduras</figcaption>
+                    </figure>
+                        <ol>
+                            <li>Cebolla</li>
+                            <li>Apio</li>
+                            <li>Remolacha</li>
+                            <li>Tomates</li>
+                        </ol>
+                </ul>
+                <ul>
+                    <li class="titulo" >Carnes</li>
+                    <figure>
+                    <img src="./clase_Img/carnes.jpg" alt="foto de carnes">
+                    <figcaption>Es la imagen de unas carnes</figcaption>
+                    </figure>
+                        <ol>
+                            <li>Chicharron</li>
+                            <li>Panceta</li>
+                            <li>Tocino</li>
+                            <li>Costillas</li>
+                        </ol>
+                </ul>
+                <ul>
+                    <video controls preload="auto">
+                        <source  src="./clase_video/Carne Asada.mp4" />
+                    </video>
+                    <li>Te dejo una receta deliciosa de un asado argentino</li>
+                </ul>
+            </section>
+        </main> 
+    </nav>
+</body>
+</html>
